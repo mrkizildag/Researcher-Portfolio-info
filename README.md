@@ -30,7 +30,7 @@ This is a modern and responsive academic portfolio website built to showcase the
 
 ---
 
-## 🔒 Why This Repo is Private
+## Why This Repo is Private
 
 To prevent the exposure of:
 
@@ -42,7 +42,7 @@ Making the repo private ensures the security of internal tools and researcher da
 
 ---
 
-## 📬 Contact
+## Contact
 
 **Dr. Nuray Kızıldağ**  
 ✉️ [nuraykizildag@gtu.edu.tr](mailto:nuraykizildag@gtu.edu.tr)  
